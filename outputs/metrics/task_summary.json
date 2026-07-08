@@ -1,0 +1,26 @@
+{
+  "single_step": {
+    "display_name": "单步预测（未来 10 分钟）",
+    "lookback_steps": 48,
+    "horizon_steps": 1,
+    "train_samples": 7353,
+    "val_samples": 2066,
+    "test_samples": 1010
+  },
+  "multi_step_1h": {
+    "display_name": "多步预测 A（未来 1 小时）",
+    "lookback_steps": 48,
+    "horizon_steps": 6,
+    "train_samples": 7348,
+    "val_samples": 2061,
+    "test_samples": 1005
+  },
+  "multi_step_16h": {
+    "display_name": "多步预测 B（未来 16 小时）",
+    "lookback_steps": 48,
+    "horizon_steps": 96,
+    "train_samples": 7258,
+    "val_samples": 1971,
+    "test_samples": 915
+  }
+}

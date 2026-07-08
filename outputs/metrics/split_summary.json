@@ -1,0 +1,11 @@
+{
+  "train_rows": 7401,
+  "val_rows": 2114,
+  "test_rows": 1058,
+  "train_ratio": 0.7,
+  "val_ratio": 0.1999,
+  "test_ratio": 0.1001,
+  "train_end_timestamp": "2017-01-09T23:10:00",
+  "val_end_timestamp": "2017-01-24T15:30:00",
+  "test_end_timestamp": "2017-01-31T23:50:00"
+}

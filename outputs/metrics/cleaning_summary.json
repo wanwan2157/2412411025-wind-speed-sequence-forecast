@@ -1,0 +1,41 @@
+{
+  "missing_values_before": {
+    "timestamp": 0,
+    "speed_avg_10m": 0,
+    "speed_max_10m": 0,
+    "direction_avg": 0,
+    "temperature_avg": 0,
+    "temperature_max": 0,
+    "pressure_avg": 0,
+    "pressure_max": 0,
+    "humidity_avg": 0,
+    "humidity_max": 0,
+    "height": 0,
+    "speed_avg_50m": 0,
+    "speed_avg_100m": 0
+  },
+  "missing_values_after": {
+    "timestamp": 0,
+    "speed_avg_10m": 0,
+    "speed_max_10m": 0,
+    "direction_avg": 0,
+    "temperature_avg": 0,
+    "temperature_max": 0,
+    "pressure_avg": 0,
+    "pressure_max": 0,
+    "humidity_avg": 0,
+    "humidity_max": 0,
+    "height": 0,
+    "speed_avg_50m": 0,
+    "speed_avg_100m": 0
+  },
+  "anomaly_counts": {
+    "humidity_avg_above_100": 4,
+    "humidity_max_above_100": 131,
+    "negative_speed_values": 0
+  },
+  "strategy": {
+    "missing_values": "若存在缺失值则进行线性插值，并使用前向/后向填充兜底；本数据集中实际缺失值为 0。",
+    "anomalies": "将湿度裁剪到 [0, 100]，将风向按 360 度取模，并将风速类变量限制为非负值。"
+  }
+}
